@@ -1,0 +1,9 @@
+.env
+vendor/
+upload/
+uploads/
+admin/application/config/database.php
+*.sql
+*.log
+*.zip
+.DS_Store
